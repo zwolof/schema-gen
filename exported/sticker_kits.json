@@ -255357,5 +255357,465 @@
       "id": 177517735,
       "name": "z4KR"
     }
+  },
+  {
+    "definition_index": 12711,
+    "market_hash_name": "Sticker | FalleN (Champion) | Singapore 2026",
+    "name": "singapore2026_signature_fallen_champion",
+    "sticker_material": "singapore2026/sig_fallen_champion",
+    "image": "econ/stickers/singapore2026/sig_fallen_champion",
+    "rarity": "rare",
+    "effect": "normal",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 424467,
+      "name": "FalleN"
+    }
+  },
+  {
+    "definition_index": 12712,
+    "market_hash_name": "Sticker | FalleN (Foil, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_fallen_foil_champion",
+    "sticker_material": "singapore2026/sig_fallen_champion_foil",
+    "image": "econ/stickers/singapore2026/sig_fallen_champion_foil",
+    "rarity": "mythical",
+    "effect": "foil",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 424467,
+      "name": "FalleN"
+    }
+  },
+  {
+    "definition_index": 12713,
+    "market_hash_name": "Sticker | FalleN (Holo, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_fallen_holo_champion",
+    "sticker_material": "singapore2026/sig_fallen_champion_holo",
+    "image": "econ/stickers/singapore2026/sig_fallen_champion_holo",
+    "rarity": "legendary",
+    "effect": "holo",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 424467,
+      "name": "FalleN"
+    }
+  },
+  {
+    "definition_index": 12714,
+    "market_hash_name": "Sticker | FalleN (Gold, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_fallen_gold_champion",
+    "sticker_material": "singapore2026/sig_fallen_champion_gold",
+    "image": "econ/stickers/singapore2026/sig_fallen_champion_gold",
+    "rarity": "ancient",
+    "effect": "gold",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 424467,
+      "name": "FalleN"
+    }
+  },
+  {
+    "definition_index": 12715,
+    "market_hash_name": "Sticker | KSCERATO (Champion) | Singapore 2026",
+    "name": "singapore2026_signature_kscerato_champion",
+    "sticker_material": "singapore2026/sig_kscerato_champion",
+    "image": "econ/stickers/singapore2026/sig_kscerato_champion",
+    "rarity": "rare",
+    "effect": "normal",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 98234764,
+      "name": "KSCERATO"
+    }
+  },
+  {
+    "definition_index": 12716,
+    "market_hash_name": "Sticker | KSCERATO (Foil, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_kscerato_foil_champion",
+    "sticker_material": "singapore2026/sig_kscerato_champion_foil",
+    "image": "econ/stickers/singapore2026/sig_kscerato_champion_foil",
+    "rarity": "mythical",
+    "effect": "foil",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 98234764,
+      "name": "KSCERATO"
+    }
+  },
+  {
+    "definition_index": 12717,
+    "market_hash_name": "Sticker | KSCERATO (Holo, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_kscerato_holo_champion",
+    "sticker_material": "singapore2026/sig_kscerato_champion_holo",
+    "image": "econ/stickers/singapore2026/sig_kscerato_champion_holo",
+    "rarity": "legendary",
+    "effect": "holo",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 98234764,
+      "name": "KSCERATO"
+    }
+  },
+  {
+    "definition_index": 12718,
+    "market_hash_name": "Sticker | KSCERATO (Gold, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_kscerato_gold_champion",
+    "sticker_material": "singapore2026/sig_kscerato_champion_gold",
+    "image": "econ/stickers/singapore2026/sig_kscerato_champion_gold",
+    "rarity": "ancient",
+    "effect": "gold",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 98234764,
+      "name": "KSCERATO"
+    }
+  },
+  {
+    "definition_index": 12719,
+    "market_hash_name": "Sticker | molodoy (Champion) | Singapore 2026",
+    "name": "singapore2026_signature_molodoy_champion",
+    "sticker_material": "singapore2026/sig_molodoy_champion",
+    "image": "econ/stickers/singapore2026/sig_molodoy_champion",
+    "rarity": "rare",
+    "effect": "normal",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 240716562,
+      "name": "molodoy"
+    }
+  },
+  {
+    "definition_index": 12720,
+    "market_hash_name": "Sticker | molodoy (Foil, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_molodoy_foil_champion",
+    "sticker_material": "singapore2026/sig_molodoy_champion_foil",
+    "image": "econ/stickers/singapore2026/sig_molodoy_champion_foil",
+    "rarity": "mythical",
+    "effect": "foil",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 240716562,
+      "name": "molodoy"
+    }
+  },
+  {
+    "definition_index": 12721,
+    "market_hash_name": "Sticker | molodoy (Holo, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_molodoy_holo_champion",
+    "sticker_material": "singapore2026/sig_molodoy_champion_holo",
+    "image": "econ/stickers/singapore2026/sig_molodoy_champion_holo",
+    "rarity": "legendary",
+    "effect": "holo",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 240716562,
+      "name": "molodoy"
+    }
+  },
+  {
+    "definition_index": 12722,
+    "market_hash_name": "Sticker | molodoy (Gold, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_molodoy_gold_champion",
+    "sticker_material": "singapore2026/sig_molodoy_champion_gold",
+    "image": "econ/stickers/singapore2026/sig_molodoy_champion_gold",
+    "rarity": "ancient",
+    "effect": "gold",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 240716562,
+      "name": "molodoy"
+    }
+  },
+  {
+    "definition_index": 12723,
+    "market_hash_name": "Sticker | YEKINDAR (Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yekindar_champion",
+    "sticker_material": "singapore2026/sig_yekindar_champion",
+    "image": "econ/stickers/singapore2026/sig_yekindar_champion",
+    "rarity": "rare",
+    "effect": "normal",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 174136197,
+      "name": "YEKINDAR"
+    }
+  },
+  {
+    "definition_index": 12724,
+    "market_hash_name": "Sticker | YEKINDAR (Foil, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yekindar_foil_champion",
+    "sticker_material": "singapore2026/sig_yekindar_champion_foil",
+    "image": "econ/stickers/singapore2026/sig_yekindar_champion_foil",
+    "rarity": "mythical",
+    "effect": "foil",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 174136197,
+      "name": "YEKINDAR"
+    }
+  },
+  {
+    "definition_index": 12725,
+    "market_hash_name": "Sticker | YEKINDAR (Holo, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yekindar_holo_champion",
+    "sticker_material": "singapore2026/sig_yekindar_champion_holo",
+    "image": "econ/stickers/singapore2026/sig_yekindar_champion_holo",
+    "rarity": "legendary",
+    "effect": "holo",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 174136197,
+      "name": "YEKINDAR"
+    }
+  },
+  {
+    "definition_index": 12726,
+    "market_hash_name": "Sticker | YEKINDAR (Gold, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yekindar_gold_champion",
+    "sticker_material": "singapore2026/sig_yekindar_champion_gold",
+    "image": "econ/stickers/singapore2026/sig_yekindar_champion_gold",
+    "rarity": "ancient",
+    "effect": "gold",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 174136197,
+      "name": "YEKINDAR"
+    }
+  },
+  {
+    "definition_index": 12727,
+    "market_hash_name": "Sticker | yuurih (Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yuurih_champion",
+    "sticker_material": "singapore2026/sig_yuurih_champion",
+    "image": "econ/stickers/singapore2026/sig_yuurih_champion",
+    "rarity": "rare",
+    "effect": "normal",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 204704832,
+      "name": "yuurih"
+    }
+  },
+  {
+    "definition_index": 12728,
+    "market_hash_name": "Sticker | yuurih (Foil, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yuurih_foil_champion",
+    "sticker_material": "singapore2026/sig_yuurih_champion_foil",
+    "image": "econ/stickers/singapore2026/sig_yuurih_champion_foil",
+    "rarity": "mythical",
+    "effect": "foil",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 204704832,
+      "name": "yuurih"
+    }
+  },
+  {
+    "definition_index": 12729,
+    "market_hash_name": "Sticker | yuurih (Holo, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yuurih_holo_champion",
+    "sticker_material": "singapore2026/sig_yuurih_champion_holo",
+    "image": "econ/stickers/singapore2026/sig_yuurih_champion_holo",
+    "rarity": "legendary",
+    "effect": "holo",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 204704832,
+      "name": "yuurih"
+    }
+  },
+  {
+    "definition_index": 12730,
+    "market_hash_name": "Sticker | yuurih (Gold, Champion) | Singapore 2026",
+    "name": "singapore2026_signature_yuurih_gold_champion",
+    "sticker_material": "singapore2026/sig_yuurih_champion_gold",
+    "image": "econ/stickers/singapore2026/sig_yuurih_champion_gold",
+    "rarity": "ancient",
+    "effect": "gold",
+    "type": "autograph",
+    "item_set_id": "crate_signature_pack_singapore2026_group_players",
+    "tournament": {
+      "id": 27,
+      "name": "PGL Singapore 2026"
+    },
+    "team": {
+      "id": 85,
+      "name": "FURIA"
+    },
+    "player": {
+      "id": 204704832,
+      "name": "yuurih"
+    }
   }
 ]

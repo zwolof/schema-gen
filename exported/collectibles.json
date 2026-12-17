@@ -5556,6 +5556,78 @@
     "market_hash_name": "Premier Season Five Medal"
   },
   {
+    "definition_index": 5182,
+    "name": "prestige coin 2027",
+    "type": "service_medal",
+    "display_model": "models/inventory_items/service_medal_2027_lvl1.vmdl",
+    "prefab": "prestige_coin",
+    "description": "Awarded for outstanding service and achievement in 2027.",
+    "rarity": "",
+    "image": "econ/status_icons/service_medal_2027_lvl1",
+    "tournament_event_id": 0,
+    "market_hash_name": "2027 Service Medal"
+  },
+  {
+    "definition_index": 5183,
+    "name": "prestige coin 2027 level 2",
+    "type": "service_medal",
+    "display_model": "models/inventory_items/service_medal_2027_lvl2.vmdl",
+    "prefab": "prestige_coin",
+    "description": "Awarded for outstanding service and achievement in 2027.",
+    "rarity": "",
+    "image": "econ/status_icons/service_medal_2027_lvl2",
+    "tournament_event_id": 0,
+    "market_hash_name": "2027 Service Medal"
+  },
+  {
+    "definition_index": 5184,
+    "name": "prestige coin 2027 level 3",
+    "type": "service_medal",
+    "display_model": "models/inventory_items/service_medal_2027_lvl3.vmdl",
+    "prefab": "prestige_coin",
+    "description": "Awarded for outstanding service and achievement in 2027.",
+    "rarity": "",
+    "image": "econ/status_icons/service_medal_2027_lvl3",
+    "tournament_event_id": 0,
+    "market_hash_name": "2027 Service Medal"
+  },
+  {
+    "definition_index": 5185,
+    "name": "prestige coin 2027 level 4",
+    "type": "service_medal",
+    "display_model": "models/inventory_items/service_medal_2027_lvl4.vmdl",
+    "prefab": "prestige_coin",
+    "description": "Awarded for outstanding service and achievement in 2027.",
+    "rarity": "",
+    "image": "econ/status_icons/service_medal_2027_lvl4",
+    "tournament_event_id": 0,
+    "market_hash_name": "2027 Service Medal"
+  },
+  {
+    "definition_index": 5186,
+    "name": "prestige coin 2027 level 5",
+    "type": "service_medal",
+    "display_model": "models/inventory_items/service_medal_2027_lvl5.vmdl",
+    "prefab": "prestige_coin",
+    "description": "Awarded for outstanding service and achievement in 2027.",
+    "rarity": "",
+    "image": "econ/status_icons/service_medal_2027_lvl5",
+    "tournament_event_id": 0,
+    "market_hash_name": "2027 Service Medal"
+  },
+  {
+    "definition_index": 5187,
+    "name": "prestige coin 2027 level 6",
+    "type": "service_medal",
+    "display_model": "models/inventory_items/service_medal_2027_lvl6.vmdl",
+    "prefab": "prestige_coin",
+    "description": "Awarded for outstanding service and achievement in 2027.",
+    "rarity": "",
+    "image": "econ/status_icons/service_medal_2027_lvl6",
+    "tournament_event_id": 0,
+    "market_hash_name": "2027 Service Medal"
+  },
+  {
     "definition_index": 6001,
     "name": "Collectible Pin - Dust II",
     "type": "map_pin",

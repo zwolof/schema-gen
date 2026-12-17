@@ -249,19 +249,19 @@
     "generated_id": "C424467NP",
     "group": 2,
     "name": "Sticker | FalleN (Normal)",
-    "count": 18
+    "count": 19
   },
   {
     "generated_id": "C424467FP",
     "group": 2,
     "name": "Sticker | FalleN (Foil)",
-    "count": 14
+    "count": 15
   },
   {
     "generated_id": "C424467GP",
     "group": 2,
     "name": "Sticker | FalleN (Gold)",
-    "count": 19
+    "count": 20
   },
   {
     "generated_id": "C54512474NP",
@@ -4425,37 +4425,37 @@
     "generated_id": "C98234764NP",
     "group": 2,
     "name": "Sticker | KSCERATO (Normal)",
-    "count": 12
+    "count": 13
   },
   {
     "generated_id": "C98234764FP",
     "group": 2,
     "name": "Sticker | KSCERATO (Foil)",
-    "count": 6
+    "count": 7
   },
   {
     "generated_id": "C98234764GP",
     "group": 2,
     "name": "Sticker | KSCERATO (Gold)",
-    "count": 13
+    "count": 14
   },
   {
     "generated_id": "C204704832NP",
     "group": 2,
     "name": "Sticker | yuurih (Normal)",
-    "count": 12
+    "count": 13
   },
   {
     "generated_id": "C204704832FP",
     "group": 2,
     "name": "Sticker | yuurih (Foil)",
-    "count": 6
+    "count": 7
   },
   {
     "generated_id": "C204704832GP",
     "group": 2,
     "name": "Sticker | yuurih (Gold)",
-    "count": 13
+    "count": 14
   },
   {
     "generated_id": "C11977189NP",
@@ -5649,7 +5649,7 @@
     "generated_id": "C98234764HP",
     "group": 2,
     "name": "Sticker | KSCERATO (Holo)",
-    "count": 11
+    "count": 12
   },
   {
     "generated_id": "C36104456HP",
@@ -5667,7 +5667,7 @@
     "generated_id": "C204704832HP",
     "group": 2,
     "name": "Sticker | yuurih (Holo)",
-    "count": 11
+    "count": 12
   },
   {
     "generated_id": "C166970562HP",
@@ -5685,19 +5685,19 @@
     "generated_id": "C174136197NP",
     "group": 2,
     "name": "Sticker | YEKINDAR (Normal)",
-    "count": 8
+    "count": 9
   },
   {
     "generated_id": "C174136197HP",
     "group": 2,
     "name": "Sticker | YEKINDAR (Holo)",
-    "count": 9
+    "count": 10
   },
   {
     "generated_id": "C174136197GP",
     "group": 2,
     "name": "Sticker | YEKINDAR (Gold)",
-    "count": 9
+    "count": 10
   },
   {
     "generated_id": "C75859856HP",
@@ -6435,7 +6435,7 @@
     "generated_id": "C424467HP",
     "group": 2,
     "name": "Sticker | FalleN (Holo)",
-    "count": 9
+    "count": 10
   },
   {
     "generated_id": "C38921219HP",
@@ -9843,25 +9843,25 @@
     "generated_id": "C240716562NP",
     "group": 2,
     "name": "Sticker | molodoy (Normal)",
-    "count": 4
+    "count": 5
   },
   {
     "generated_id": "C240716562FP",
     "group": 2,
     "name": "Sticker | molodoy (Foil)",
-    "count": 4
+    "count": 5
   },
   {
     "generated_id": "C240716562HP",
     "group": 2,
     "name": "Sticker | molodoy (Holo)",
-    "count": 5
+    "count": 6
   },
   {
     "generated_id": "C240716562GP",
     "group": 2,
     "name": "Sticker | molodoy (Gold)",
-    "count": 5
+    "count": 6
   },
   {
     "generated_id": "C50230614FP",
@@ -11097,7 +11097,7 @@
     "generated_id": "C85NTT",
     "group": 3,
     "name": "Sticker | FURIA (Normal)",
-    "count": 73
+    "count": 78
   },
   {
     "generated_id": "C25EE",
@@ -11121,7 +11121,7 @@
     "generated_id": "C85HTT",
     "group": 3,
     "name": "Sticker | FURIA (Holo)",
-    "count": 69
+    "count": 74
   },
   {
     "generated_id": "C25GEE",
@@ -11133,7 +11133,7 @@
     "generated_id": "C85GTT",
     "group": 3,
     "name": "Sticker | FURIA (Gold)",
-    "count": 79
+    "count": 84
   },
   {
     "generated_id": "C424467P",
@@ -12543,7 +12543,7 @@
     "generated_id": "C174136197FP",
     "group": 2,
     "name": "Sticker | YEKINDAR (Foil)",
-    "count": 3
+    "count": 4
   },
   {
     "generated_id": "C915367451NP",
@@ -13365,7 +13365,7 @@
     "generated_id": "C27NEE",
     "group": 2,
     "name": "Sticker | Singapore 2026 (Normal)",
-    "count": 193
+    "count": 198
   },
   {
     "generated_id": "C106NTT",
@@ -13377,7 +13377,7 @@
     "generated_id": "C27FEE",
     "group": 2,
     "name": "Sticker | Singapore 2026 (Foil)",
-    "count": 193
+    "count": 198
   },
   {
     "generated_id": "C106FTT",
@@ -13389,7 +13389,7 @@
     "generated_id": "C27HEE",
     "group": 2,
     "name": "Sticker | Singapore 2026 (Holo)",
-    "count": 193
+    "count": 198
   },
   {
     "generated_id": "C106HTT",
@@ -13401,7 +13401,7 @@
     "generated_id": "C27GEE",
     "group": 2,
     "name": "Sticker | Singapore 2026 (Gold)",
-    "count": 193
+    "count": 198
   },
   {
     "generated_id": "C106GTT",
@@ -14055,7 +14055,7 @@
     "generated_id": "C27AE",
     "group": 1,
     "name": "Sticker | Singapore 2026",
-    "count": 772
+    "count": 792
   },
   {
     "generated_id": "C9419182AP",
@@ -14091,7 +14091,7 @@
     "generated_id": "C424467AP",
     "group": 2,
     "name": "Sticker | FalleN",
-    "count": 65
+    "count": 69
   },
   {
     "generated_id": "C54512474AP",
@@ -15387,13 +15387,13 @@
     "generated_id": "C98234764AP",
     "group": 2,
     "name": "Sticker | KSCERATO",
-    "count": 48
+    "count": 52
   },
   {
     "generated_id": "C204704832AP",
     "group": 2,
     "name": "Sticker | yuurih",
-    "count": 48
+    "count": 52
   },
   {
     "generated_id": "C11977189AP",
@@ -15741,7 +15741,7 @@
     "generated_id": "C174136197AP",
     "group": 2,
     "name": "Sticker | YEKINDAR",
-    "count": 34
+    "count": 38
   },
   {
     "generated_id": "C126680222AP",
@@ -16845,7 +16845,7 @@
     "generated_id": "C240716562AP",
     "group": 2,
     "name": "Sticker | molodoy",
-    "count": 19
+    "count": 23
   },
   {
     "generated_id": "C374549101AP",
